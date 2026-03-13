@@ -1,0 +1,142 @@
+/* Glassmorphism Header */
+.header-glass {
+    background: rgba(10, 10, 15, 0.65) !important;
+    backdrop-filter: blur(15px) saturate(150%) !important;
+    -webkit-backdrop-filter: blur(15px) saturate(150%) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Gradient Text for Headings */
+.text-gradient {
+    /* Un gradiente premium sutil pero vibrante */
+    background: linear-gradient(135deg, #0dcaf0, #0d6efd);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+}
+
+/* Enhancing Parallax Images with modern 3D look */
+.hero-wrap .scene img {
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4) !important;
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s ease;
+}
+
+.hero-wrap .scene img:hover {
+    transform: scale(1.05) translateY(-5px) !important;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.6) !important;
+}
+
+/* Premium interactions on roadmap items */
+.roadmap .row {
+    transition: all 0.4s ease;
+    border-radius: 12px;
+    padding: 10px;
+    margin-left: -10px;
+    margin-right: -10px;
+}
+
+.roadmap .row:hover {
+    background: rgba(255, 255, 255, 0.03);
+    transform: translateY(-5px);
+}
+
+.roadmap .row:hover .step-pr {
+    box-shadow: 0 0 20px rgba(13, 110, 253, 0.4) !important;
+    transform: scale(1.1);
+}
+
+/* Elevating the badge on hover */
+.roadmap .row:hover .badge {
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* FAQ Accordion Styling (Premium Look) */
+.accordion-dark .accordion-item {
+    background: rgba(255, 255, 255, 0.03) !important;
+    border: 1px solid rgba(255, 255, 255, 0.06) !important;
+    border-radius: 16px !important;
+    margin-bottom: 15px;
+    overflow: hidden;
+    backdrop-filter: blur(12px);
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.accordion-dark .accordion-item:hover {
+    background: rgba(255, 255, 255, 0.06) !important;
+    border-color: rgba(255, 255, 255, 0.15) !important;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+    transform: translateY(-2px);
+}
+
+.accordion-dark .accordion-button {
+    background: transparent !important;
+    box-shadow: none !important;
+    color: #f8f9fa !important;
+    font-weight: 600;
+    padding: 1.25rem 1.7rem;
+}
+
+.accordion-dark .accordion-button:not(.collapsed) {
+    color: #0dcaf0 !important;
+    background: rgba(255, 255, 255, 0.02) !important;
+}
+
+.accordion-dark .accordion-body {
+    color: #ced4da !important;
+    padding: 0 1.7rem 1.5rem 1.7rem;
+    line-height: 1.7;
+}
+
+/* Elevate Buttons */
+.btn {
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3) !important;
+}
+
+/* Enhance primary buttons */
+.btn-primary {
+    background: linear-gradient(135deg, #0d6efd, #0b5ed7) !important;
+    border: none !important;
+}
+.btn-primary:active {
+    transform: translateY(-1px);
+}
+
+/* Hover Translate for Ecosystem Cards */
+.hover-translate {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-decoration: none !important;
+}
+
+.hover-translate:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(13, 110, 253, 0.2) !important;
+    border-color: rgba(13, 110, 253, 0.4) !important;
+}
+
+.hover-translate h4 {
+    transition: color 0.3s ease;
+}
+
+.hover-translate:hover h4 {
+    color: #0dcaf0 !important;
+}
+
+/* Glassmorphism Cards for Ecosystem Section */
+.card-glass {
+    background: rgba(255, 255, 255, 0.05) !important;
+    backdrop-filter: blur(12px) saturate(180%) !important;
+    -webkit-backdrop-filter: blur(12px) saturate(180%) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+.card-glass:hover {
+    background: rgba(255, 255, 255, 0.08) !important;
+}
